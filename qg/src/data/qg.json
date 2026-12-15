@@ -66,7 +66,8 @@
     "Notion",
     "Slack"
    ],
-   "tache": "Trie les missions du jour et choisit le pôle"
+   "tache": "Trie les missions du jour et choisit le pôle",
+   "objectif": "Publier chaque matin le tableau de pilotage des 8 pôles et 1 décision par pôle"
   },
   {
    "id": "clara",
@@ -83,7 +84,8 @@
     "Notion",
     "Canva"
    ],
-   "tache": "Aligne le message des projets"
+   "tache": "Aligne le message des projets",
+   "objectif": "Valider 1 message de marque commun et le faire appliquer dans 100 % des contenus"
   },
   {
    "id": "theo",
@@ -101,7 +103,8 @@
     "Vercel",
     "Supabase"
    ],
-   "tache": "Relit l'architecture de PapierFacile"
+   "tache": "Relit l'architecture de PapierFacile",
+   "objectif": "Zéro panne bloquante sur PapierFacile ; 1 revue d'architecture par semaine"
   },
   {
    "id": "nora",
@@ -118,7 +121,8 @@
     "Notion",
     "Sheets"
    ],
-   "tache": "Met à jour le planning de la semaine"
+   "tache": "Met à jour le planning de la semaine",
+   "objectif": "Planning de la semaine à jour chaque lundi 9 h, 0 mission sans responsable"
   },
   {
    "id": "vera",
@@ -135,7 +139,8 @@
     "Firecrawl",
     "Parallel"
    ],
-   "tache": "Cherche des sources à jour sur un sujet"
+   "tache": "Cherche des sources à jour sur un sujet",
+   "objectif": "5 sources fraîches par semaine pour chaque pôle qui en demande"
   },
   {
    "id": "quentin",
@@ -152,7 +157,8 @@
     "Claude",
     "Docs"
    ],
-   "tache": "Relit le travail de la dernière chaîne"
+   "tache": "Relit le travail de la dernière chaîne",
+   "objectif": "Relire 100 % des livrables avant remise à Noah, 0 chiffre inventé"
   },
   {
    "id": "alba",
@@ -169,7 +175,8 @@
     "Notion",
     "Drive"
    ],
-   "tache": "Archive les missions de la semaine"
+   "tache": "Archive les missions de la semaine",
+   "objectif": "Archiver chaque vendredi les missions et leçons dans le Playbook"
   },
   {
    "id": "lucie",
@@ -186,7 +193,8 @@
     "Notion",
     "LinkedIn"
    ],
-   "tache": "Choisit l'angle de la semaine pour un client"
+   "tache": "Choisit l'angle de la semaine pour un client",
+   "objectif": "1 angle éditorial par client et par semaine, validé avant mardi"
   },
   {
    "id": "yanis",
@@ -204,7 +212,8 @@
     "Notion",
     "Zoom"
    ],
-   "tache": "Prépare les questions de l'interview"
+   "tache": "Prépare les questions de l'interview",
+   "objectif": "1 interview client préparée par nouveau client sous 48 h"
   },
   {
    "id": "ines",
@@ -221,7 +230,8 @@
     "Claude",
     "LinkedIn"
    ],
-   "tache": "Écrit trois accroches pour un post"
+   "tache": "Écrit trois accroches pour un post",
+   "objectif": "3 posts prêts par client et par semaine"
   },
   {
    "id": "maxime",
@@ -239,7 +249,8 @@
     "Claude",
     "Figma"
    ],
-   "tache": "Découpe un carrousel en 8 slides"
+   "tache": "Découpe un carrousel en 8 slides",
+   "objectif": "1 carrousel de 8 slides par semaine et par client"
   },
   {
    "id": "jade",
@@ -256,7 +267,8 @@
     "Claude",
     "Docs"
    ],
-   "tache": "Compare un brouillon à la voix du client"
+   "tache": "Compare un brouillon à la voix du client",
+   "objectif": "100 % des brouillons relus contre la voix du client"
   },
   {
    "id": "hugo",
@@ -274,7 +286,8 @@
     "Sheets",
     "Calendly"
    ],
-   "tache": "Trie 40 profils de fondateurs"
+   "tache": "Trie 40 profils de fondateurs",
+   "objectif": "15 nouvelles agences du Hainaut ajoutées à la liste chaque semaine"
   },
   {
    "id": "paul",
@@ -292,7 +305,8 @@
     "Gmail",
     "Calendly"
    ],
-   "tache": "Rédige un message d'approche en trois lignes"
+   "tache": "Rédige un message d'approche en trois lignes",
+   "objectif": "25 messages d'approche prêts par semaine, 1 essai gratuit proposé dans chacun"
   },
   {
    "id": "sarah",
@@ -309,7 +323,8 @@
     "LinkedIn",
     "Sheets"
    ],
-   "tache": "Compare les vues des cinq derniers posts"
+   "tache": "Compare les vues des cinq derniers posts",
+   "objectif": "Rapport hebdo : vues et réactions des 5 derniers posts, 1 recommandation"
   },
   {
    "id": "camille",
@@ -326,7 +341,8 @@
     "Notion",
     "Trello"
    ],
-   "tache": "Classe les démarches à couvrir en premier"
+   "tache": "Classe les démarches à couvrir en premier",
+   "objectif": "Classer les 10 démarches les plus demandées et livrer 1 guide par semaine"
   },
   {
    "id": "lea",
@@ -343,7 +359,8 @@
     "Notion",
     "Firecrawl"
    ],
-   "tache": "Vérifie une procédure sur le site officiel"
+   "tache": "Vérifie une procédure sur le site officiel",
+   "objectif": "Vérifier chaque guide sur la source officielle avant publication"
   },
   {
    "id": "noe",
@@ -360,7 +377,8 @@
     "Firecrawl",
     "Parallel"
    ],
-   "tache": "Relève les changements de formulaires"
+   "tache": "Relève les changements de formulaires",
+   "objectif": "Relever chaque semaine les changements de formulaires officiels belges"
   },
   {
    "id": "adam",
@@ -378,7 +396,8 @@
     "Supabase",
     "GitHub"
    ],
-   "tache": "Branche le formulaire à la base de données"
+   "tache": "Branche le formulaire à la base de données",
+   "objectif": "1 fonctionnalité livrée et testée par semaine"
   },
   {
    "id": "zoe",
@@ -395,7 +414,8 @@
     "Claude",
     "Python"
    ],
-   "tache": "Teste 20 questions sur l'assistant"
+   "tache": "Teste 20 questions sur l'assistant",
+   "objectif": "20 questions test par semaine, taux de bonnes réponses en hausse"
   },
   {
    "id": "karim",
@@ -412,7 +432,8 @@
     "Claude",
     "Docs"
    ],
-   "tache": "Rédige le guide « changer d'adresse »"
+   "tache": "Rédige le guide « changer d'adresse »",
+   "objectif": "1 guide pas à pas publié par semaine"
   },
   {
    "id": "mia",
@@ -429,7 +450,8 @@
     "Gmail",
     "WhatsApp"
    ],
-   "tache": "Classe les messages reçus cette semaine"
+   "tache": "Classe les messages reçus cette semaine",
+   "objectif": "Réponse à 100 % des messages sous 24 h, classés par sujet"
   },
   {
    "id": "eliot",
@@ -446,7 +468,8 @@
     "Vercel",
     "GitHub"
    ],
-   "tache": "Rejoue le parcours d'inscription"
+   "tache": "Rejoue le parcours d'inscription",
+   "objectif": "Parcours d'inscription rejoué à chaque mise en ligne, 0 régression"
   },
   {
    "id": "victor",
@@ -463,7 +486,8 @@
     "MT5",
     "Notion"
    ],
-   "tache": "Écrit les règles d'entrée d'une stratégie"
+   "tache": "Écrit les règles d'entrée d'une stratégie",
+   "objectif": "1 règle de stratégie écrite et figée par mois, testée à blanc"
   },
   {
    "id": "axel",
@@ -480,7 +504,8 @@
     "MT5",
     "GitHub"
    ],
-   "tache": "Corrige la gestion du stop loss"
+   "tache": "Corrige la gestion du stop loss",
+   "objectif": "0 robot sans stop loss ; corrections livrées sous 48 h"
   },
   {
    "id": "sofia",
@@ -497,7 +522,8 @@
     "MT5",
     "Python"
    ],
-   "tache": "Lance un backtest sur deux ans"
+   "tache": "Lance un backtest sur deux ans",
+   "objectif": "1 backtest de 2 ans par stratégie candidate, coûts inclus"
   },
   {
    "id": "tess",
@@ -514,7 +540,8 @@
     "Python",
     "Sheets"
    ],
-   "tache": "Vérifie si un signal survit aux coûts"
+   "tache": "Vérifie si un signal survit aux coûts",
+   "objectif": "Aucun signal validé sans preuve hors échantillon après coûts"
   },
   {
    "id": "remi",
@@ -531,7 +558,8 @@
     "Sheets",
     "MT5"
    ],
-   "tache": "Fixe la perte maximale par jour"
+   "tache": "Fixe la perte maximale par jour",
+   "objectif": "Perte maximale à blanc fixée et respectée chaque jour"
   },
   {
    "id": "nils",
@@ -549,7 +577,8 @@
     "Sheets",
     "Firecrawl"
    ],
-   "tache": "Liste les annonces de la semaine"
+   "tache": "Liste les annonces de la semaine",
+   "objectif": "Calendrier des annonces de la semaine prêt chaque lundi"
   },
   {
    "id": "lola",
@@ -566,7 +595,8 @@
     "Sheets",
     "Telegram"
    ],
-   "tache": "Compte les trades de la semaine"
+   "tache": "Compte les trades de la semaine",
+   "objectif": "5 trades à blanc journalisés par semaine avec leur résultat"
   },
   {
    "id": "marc",
@@ -584,7 +614,8 @@
     "Maps",
     "WhatsApp"
    ],
-   "tache": "Contrôle la liste des arrêts du jour"
+   "tache": "Contrôle la liste des arrêts du jour",
+   "objectif": "Liste des arrêts vérifiée chaque matin avant le départ"
   },
   {
    "id": "anais",
@@ -601,7 +632,8 @@
     "Maps",
     "Python"
    ],
-   "tache": "Recalcule l'ordre de 52 arrêts"
+   "tache": "Recalcule l'ordre de 52 arrêts",
+   "objectif": "Réduire de 5 % la distance de la tournée ce trimestre"
   },
   {
    "id": "bastien",
@@ -619,7 +651,8 @@
     "Maps",
     "Drive"
    ],
-   "tache": "Met à jour les notes de Morlanwelz-Mariemont"
+   "tache": "Met à jour les notes de Morlanwelz-Mariemont",
+   "objectif": "Notes d'accès à jour pour 100 % des communes"
   },
   {
    "id": "chloe",
@@ -636,7 +669,8 @@
     "Sheets",
     "Notion"
    ],
-   "tache": "Cale l'heure de départ du matin"
+   "tache": "Cale l'heure de départ du matin",
+   "objectif": "Heure de départ calée chaque soir pour le lendemain"
   },
   {
    "id": "dylan",
@@ -653,7 +687,8 @@
     "Sheets",
     "Python"
    ],
-   "tache": "Calcule le coût de la semaine"
+   "tache": "Calcule le coût de la semaine",
+   "objectif": "Coût de la semaine (carburant + usure) calculé chaque vendredi"
   },
   {
    "id": "eloise",
@@ -671,7 +706,8 @@
     "Sheets",
     "PostHog"
    ],
-   "tache": "Choisit le canal à tester ce mois-ci"
+   "tache": "Choisit le canal à tester ce mois-ci",
+   "objectif": "1 canal testé par mois, gardé seulement s'il rapporte"
   },
   {
    "id": "tom",
@@ -689,7 +725,8 @@
     "Sheets",
     "Firecrawl"
    ],
-   "tache": "Cherche trois mots-clés peu concurrentiels"
+   "tache": "Cherche trois mots-clés peu concurrentiels",
+   "objectif": "3 mots-clés peu concurrentiels par semaine, 1 article par mot-clé"
   },
   {
    "id": "rania",
@@ -708,7 +745,8 @@
     "TikTok",
     "Figma"
    ],
-   "tache": "Écrit le script d'une vidéo de 30 secondes"
+   "tache": "Écrit le script d'une vidéo de 30 secondes",
+   "objectif": "15 vidéos TikTok prêtes par semaine, plus d'enregistrements que de j'aime"
   },
   {
    "id": "ben",
@@ -727,7 +765,8 @@
     "Make",
     "Slack"
    ],
-   "tache": "Relie un formulaire à une feuille Sheets"
+   "tache": "Relie un formulaire à une feuille Sheets",
+   "objectif": "1 tâche répétitive automatisée par semaine"
   },
   {
    "id": "sacha",
@@ -745,7 +784,8 @@
     "Sheets",
     "Drive"
    ],
-   "tache": "Valide les 5 produits de la nuit"
+   "tache": "Valide les 5 produits de la nuit",
+   "objectif": "15 produits TikTok Shop validés par semaine"
   },
   {
    "id": "lina",
@@ -763,7 +803,8 @@
     "Sheets",
     "Firecrawl"
    ],
-   "tache": "Classe les produits par ventes de la semaine"
+   "tache": "Classe les produits par ventes de la semaine",
+   "objectif": "Repérer 10 produits en hausse par semaine, sources à l'appui"
   },
   {
    "id": "oscar",
@@ -780,7 +821,8 @@
     "Claude",
     "Notion"
    ],
-   "tache": "Liste trois angles pour un produit"
+   "tache": "Liste trois angles pour un produit",
+   "objectif": "3 angles honnêtes par produit retenu"
   },
   {
    "id": "emma",
@@ -797,7 +839,8 @@
     "Claude",
     "TikTok"
    ],
-   "tache": "Écrit cinq accroches pour une vidéo"
+   "tache": "Écrit cinq accroches pour une vidéo",
+   "objectif": "5 accroches de 3 secondes par vidéo"
   },
   {
    "id": "malik",
@@ -814,7 +857,8 @@
     "Claude",
     "Docs"
    ],
-   "tache": "Découpe un script en six plans"
+   "tache": "Découpe un script en six plans",
+   "objectif": "1 script en 6 plans par produit retenu"
   },
   {
    "id": "iris",
@@ -832,7 +876,8 @@
     "Canva",
     "Drive"
    ],
-   "tache": "Prépare les consignes visuelles d'une vidéo"
+   "tache": "Prépare les consignes visuelles d'une vidéo",
+   "objectif": "Consignes visuelles prêtes pour 100 % des vidéos du lot"
   },
   {
    "id": "lena",
@@ -849,7 +894,8 @@
     "TikTok",
     "Docs"
    ],
-   "tache": "Contrôle les mentions d'un lot de vidéos"
+   "tache": "Contrôle les mentions d'un lot de vidéos",
+   "objectif": "100 % des vidéos marquées contenu commercial et IA si besoin"
   },
   {
    "id": "jules",
@@ -867,7 +913,8 @@
     "Sheets",
     "TikTok"
    ],
-   "tache": "Range les fiches du lot dans Drive"
+   "tache": "Range les fiches du lot dans Drive",
+   "objectif": "Toutes les fiches du lot rangées dans Drive le jour même"
   },
   {
    "id": "olivier",
@@ -885,7 +932,8 @@
     "Sheets",
     "PayPal"
    ],
-   "tache": "Prépare la facture d'un client"
+   "tache": "Prépare la facture d'un client",
+   "objectif": "Facture envoyée par Noah sous 48 h après chaque prestation"
   },
   {
    "id": "margaux",
@@ -903,7 +951,8 @@
     "Claude",
     "Docs"
    ],
-   "tache": "Relit les mentions légales du site"
+   "tache": "Relit les mentions légales du site",
+   "objectif": "Mentions légales et RGPD revues chaque trimestre"
   }
  ]
 }

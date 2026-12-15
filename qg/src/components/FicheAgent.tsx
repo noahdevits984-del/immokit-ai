@@ -33,6 +33,8 @@ export function FicheAgent({ agent, info, onFermer }: { agent: Agent | null; inf
             <dd>{agent.specialite}</dd>
             <dt>Tâche en cours</dt>
             <dd className="fiche__tache">{agent.tache}</dd>
+            <dt>Objectif de la semaine</dt>
+            <dd>{agent.objectif}</dd>
             <dt>Activité en direct</dt>
             <dd>
               {!sources

@@ -1,8 +1,33 @@
 [
   {
+    "pole": "dir",
+    "nom": "Conseil du matin : tableau de pilotage des pôles et amélioration du Playbook à partir des résultats",
+    "horaire": "Du lundi au vendredi, 10 h 47"
+  },
+  {
+    "pole": "gr",
+    "nom": "Trois vidéos TikTok du jour (voix, images, sous-titres), déposées dans Drive pour publication par Noah",
+    "horaire": "Chaque jour, 7 h 11"
+  },
+  {
     "pole": "ts",
-    "nom": "Préparation du lot de vidéos d'affiliation (angles, accroches, scripts, fiches de publication)",
-    "horaire": "Chaque nuit"
+    "nom": "Lot de 5 produits TikTok Shop (angles, accroches, scripts, fiches de publication)",
+    "horaire": "Lundi, mercredi et vendredi, 6 h 17"
+  },
+  {
+    "pole": "gw",
+    "nom": "Prospection : nouvelles agences du Hainaut et messages d'approche prêts (envoyés par Noah)",
+    "horaire": "Du lundi au vendredi, 9 h 21"
+  },
+  {
+    "pole": "tr",
+    "nom": "Journal d'actualités des devises (test à blanc)",
+    "horaire": "Du lundi au vendredi, 8 h 07, 14 h 07 et 20 h 07"
+  },
+  {
+    "pole": "tr",
+    "nom": "Séance de trading à blanc : compte fictif, aucun argent réel",
+    "horaire": "Du lundi au vendredi, 8 h 43"
   },
   {
     "pole": "dir",
