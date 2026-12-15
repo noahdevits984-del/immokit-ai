@@ -18,6 +18,8 @@ export interface Agent {
   competences: string[];
   outils: string[];
   tache: string;
+  /** Objectif de la semaine (fixé par la direction, pas une mesure). */
+  objectif: string;
 }
 
 export const POLES = donnees.poles as Record<PoleId, Pole>;
