@@ -3,7 +3,7 @@ import { googleConfigure, lirePlage, listerDossier, type FichierDrive } from "./
 import { lireHorodatage } from "./temps";
 import type { PoleId } from "./qg";
 
-export type CleTableau = "videos" | "produits" | "trades" | "prospects" | "arrets" | "journal";
+export type CleTableau = "avalider" | "ventes" | "videos" | "produits" | "trades" | "prospects" | "arrets" | "journal";
 
 interface DefSource {
   cle: CleTableau;
@@ -14,6 +14,8 @@ interface DefSource {
 }
 
 export const SOURCES: DefSource[] = [
+  { cle: "avalider", titre: "À valider par Noah", feuille: "qg", onglet: "À valider", pole: "dir" },
+  { cle: "ventes", titre: "Ventes (chiffre d'affaires réel)", feuille: "qg", onglet: "Ventes", pole: "fa" },
   { cle: "videos", titre: "Vidéos", feuille: "qg", onglet: "Vidéos", pole: "ts" },
   { cle: "produits", titre: "Produits", feuille: "qg", onglet: "Produits", pole: "ts" },
   { cle: "trades", titre: "Trades", feuille: "qg", onglet: "Trades", pole: "tr" },

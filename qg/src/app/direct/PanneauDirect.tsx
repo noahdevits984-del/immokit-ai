@@ -5,6 +5,8 @@ import type { CleTableau, Lecture, Tableau } from "@/lib/sources";
 import { formatDateHeure } from "@/lib/temps";
 
 const ORDRE: { cle: CleTableau; ancre: string; note?: string }[] = [
+  { cle: "avalider", ancre: "a-valider", note: "Les agents préparent, toi tu approuves : rien n'est publié ni envoyé sans toi." },
+  { cle: "ventes", ancre: "ventes", note: "Montants réels saisis à la main. Aucun chiffre n'est inventé." },
   { cle: "videos", ancre: "videos" },
   { cle: "produits", ancre: "produits" },
   { cle: "trades", ancre: "trades", note: "Test à blanc, compte fictif, aucun argent réel. Aucun gain n'est promis." },
