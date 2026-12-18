@@ -56,5 +56,5 @@ test("mauvais mot de passe refusé, bon mot de passe accepté, aucune fausse don
   await page.getByRole("button", { name: "Entrer" }).click();
   await expect(page).toHaveURL(/\/direct$/);
   // Sans compte Google configuré, chaque bloc doit dire « donnée indisponible ».
-  await expect(page.getByText("donnée indisponible", { exact: true })).toHaveCount(7);
+  await expect(page.getByText("donnée indisponible", { exact: true })).toHaveCount(9);
 });

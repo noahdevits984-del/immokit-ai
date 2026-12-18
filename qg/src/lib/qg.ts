@@ -46,11 +46,12 @@ export function niveauEtage(pole: PoleId): string {
 
 /** Pôles dont l'activité est lue dans une feuille (pour le « en direct »). */
 export const SOURCES_PAR_POLE: Partial<Record<PoleId, string[]>> = {
-  dir: ["Journal d'actualités"],
+  dir: ["Journal d'actualités", "À valider"],
   ts: ["Vidéos", "Produits", "Dossier « vidéo TikTok »"],
   gw: ["Prospects"],
   tr: ["Trades"],
   lg: ["Arrêts"],
+  fa: ["Ventes"],
 };
 
 /** Liens publics vers le site officiel de chaque outil. */
@@ -90,7 +91,10 @@ export const LIENS_OUTILS: Record<string, string> = {
 
 /** Liens vers l'espace privé utiles à certains pôles (protégés par mot de passe). */
 export const LIENS_PRIVES: Partial<Record<PoleId, { label: string; href: string }[]>> = {
-  dir: [{ label: "Journal d'actualités (espace privé)", href: "/direct#journal" }],
+  dir: [
+    { label: "À valider par Noah (espace privé)", href: "/direct#a-valider" },
+    { label: "Journal d'actualités (espace privé)", href: "/direct#journal" },
+  ],
   ts: [
     { label: "Vidéos et produits (espace privé)", href: "/direct#videos" },
     { label: "Dossier Drive « vidéo TikTok » (espace privé)", href: "/direct#drive" },
@@ -98,6 +102,7 @@ export const LIENS_PRIVES: Partial<Record<PoleId, { label: string; href: string 
   gw: [{ label: "Prospects (espace privé)", href: "/direct#prospects" }],
   tr: [{ label: "Journal des trades à blanc (espace privé)", href: "/direct#trades" }],
   lg: [{ label: "Arrêts de la tournée (espace privé)", href: "/direct#arrets" }],
+  fa: [{ label: "Ventes réelles (espace privé)", href: "/direct#ventes" }],
 };
 
 /** Apparence stylisée et stable d'un personnage, dérivée de son identifiant. */
